@@ -8,7 +8,7 @@ def load_requirements(path):
 
 setup(
     name="algocomponents",
-    version="1.1.1",
+    version="1.1.2",
     packages=[
         "algocomponents",
         "algocomponents.tasks",
